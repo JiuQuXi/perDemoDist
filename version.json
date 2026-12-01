@@ -1,11 +1,11 @@
 {
-  "versionCode": 57,
-  "versionName": "4.7.7",
+  "versionCode": 83,
+  "versionName": "5.2.4",
   "minSdk": 26,
-  "size": 2599197,
-  "sha256": "bbfa83bf21e594af935c158aefb136b9a01afffabeadd3bf7612e7b031e15948",
+  "size": 2622077,
+  "sha256": "7addcd2ab3f0825f19223d7102a697432141841a4287f1a26de9706e96483e91",
   "apk": "pdl-watch.apk",
-  "notes": "修后台不提醒：前台服务改 specialUse 绕开 Android 15/16 的 6 小时上限；15 分钟兜底真正查库存；授权不再因网络抖动失效。诊断新增「提醒投递」「轮询设置」与上轮检查结果",
-  "publishedAt": "2026-11-24T12:37:16.446Z",
-  "apkVersioned": "pdl-watch-4.7.7.apk"
+  "apkVersioned": "pdl-watch-5.2.4-grab.apk",
+  "notes": "修「重装后提示卡密已绑定其他设备」：设备码改用稳定算法（ANDROID_ID 不可用时用 Build 指纹哈希），重装/清数据后仍是同一个设备码；已有设备码保持不变",
+  "publishedAt": "2026-12-01T10:00:15.887Z"
 }
