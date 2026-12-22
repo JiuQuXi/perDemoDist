@@ -1,11 +1,11 @@
 {
-  "versionCode": 101,
-  "versionName": "5.2.22",
+  "versionCode": 102,
+  "versionName": "5.2.23",
   "minSdk": 26,
-  "size": 2667217,
-  "sha256": "47adf6c244c8847a9f1d32602cce563f98f13d6a1ef76279d56cf12ca81c8e48",
+  "size": 2667741,
+  "sha256": "67348c93a4b958130ea49e608cd8114e4e0cc714b9b1ca500a25a277001ffca2",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.22.apk",
-  "notes": "上传日志新增小程序调试信息（每账号完整身份token/ticket/loginId/uuid/openId/userId/storeId/dtd/ua/sys、选中地址、监听列表）；info失败时GrabLog记录InfoDebug探路/最终响应原文；便于本地复现",
-  "publishedAt": "2026-12-22T16:37:20.590Z"
+  "apkVersioned": "pdl-watch-5.2.23.apk",
+  "notes": "结算 info 补齐小程序从购物车带来的门店字段：performanceType/businessType/tradeConfId/presaleActivityId + settlementPenetrateStoreVOStr；InfoDebug 同时记录探路请求体；保留完整身份调试信息",
+  "publishedAt": "2026-12-22T16:42:51.479Z"
 }
