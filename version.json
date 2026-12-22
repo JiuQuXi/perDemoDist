@@ -1,11 +1,11 @@
 {
-  "versionCode": 92,
-  "versionName": "5.2.13",
+  "versionCode": 93,
+  "versionName": "5.2.14",
   "minSdk": 26,
-  "size": 2663701,
-  "sha256": "5c1c6a058096c1d957b64fde7e74e321c0e44e4c5446d8527ce1b81f1b426ece",
+  "size": 2663777,
+  "sha256": "f6924d596a1d68281193608b2c1a4f108881351d34b37af82ef1b38f8ed742eb",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.13.apk",
-  "notes": "收货地址按 token 独立选择：我的→收货地址（按账号）→刷新地址，从各自胖东来小程序地址簿选地址并保存，锁单/预检直接使用所选地址 ID 与字段；修复预检坐标",
-  "publishedAt": "2026-12-22T12:23:12.303Z"
+  "apkVersioned": "pdl-watch-5.2.14.apk",
+  "notes": "新增 RK20001 重复收货手机号检查：多个账号用同一收货手机号时锁单前拦截并提示（平台会拒单）；我的→收货地址（按账号）橙色提示重复手机号；锁单结果附带每单使用的收货人/手机号/地址ID",
+  "publishedAt": "2026-12-22T14:19:48.369Z"
 }
