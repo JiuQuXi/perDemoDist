@@ -1,11 +1,11 @@
 {
-  "versionCode": 93,
-  "versionName": "5.2.14",
+  "versionCode": 94,
+  "versionName": "5.2.15",
   "minSdk": 26,
   "size": 2663777,
-  "sha256": "f6924d596a1d68281193608b2c1a4f108881351d34b37af82ef1b38f8ed742eb",
+  "sha256": "b9912d3b9a451121070ed784589907ad599b2d8f53517fa281843c74f8133d17",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.14.apk",
-  "notes": "新增 RK20001 重复收货手机号检查：多个账号用同一收货手机号时锁单前拦截并提示（平台会拒单）；我的→收货地址（按账号）橙色提示重复手机号；锁单结果附带每单使用的收货人/手机号/地址ID",
-  "publishedAt": "2026-12-22T14:19:48.369Z"
+  "apkVersioned": "pdl-watch-5.2.15.apk",
+  "notes": "去掉 App 自身的收货手机号限制：不再因多个账号同一收货手机号拦截锁单，也不在地址页警告；保留按账号独立选择小程序地址、结果展示实际地址/手机号；平台 RK20001 原样显示",
+  "publishedAt": "2026-12-22T14:56:25.172Z"
 }
