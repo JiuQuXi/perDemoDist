@@ -1,11 +1,11 @@
 {
-  "versionCode": 102,
-  "versionName": "5.2.23",
+  "versionCode": 103,
+  "versionName": "5.2.24",
   "minSdk": 26,
   "size": 2667741,
-  "sha256": "67348c93a4b958130ea49e608cd8114e4e0cc714b9b1ca500a25a277001ffca2",
+  "sha256": "c3601a61d046b021f49a6e74f9b1a67fc7ffd3d24031f2b669f8c1d8d163d27a",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.23.apk",
-  "notes": "结算 info 补齐小程序从购物车带来的门店字段：performanceType/businessType/tradeConfId/presaleActivityId + settlementPenetrateStoreVOStr；InfoDebug 同时记录探路请求体；保留完整身份调试信息",
-  "publishedAt": "2026-12-22T16:42:51.479Z"
+  "apkVersioned": "pdl-watch-5.2.24.apk",
+  "notes": "监听页删除更明确：每件商品右侧改为红色「删除」按钮；调整分单模式可勾选多个后「删除所选」批量删除监听",
+  "publishedAt": "2026-12-22T16:57:15.083Z"
 }
