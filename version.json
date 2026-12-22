@@ -1,11 +1,11 @@
 {
-  "versionCode": 91,
-  "versionName": "5.2.12",
+  "versionCode": 92,
+  "versionName": "5.2.13",
   "minSdk": 26,
-  "size": 2665065,
-  "sha256": "eaaa719be65544ed3834e87dc9ba6ea30ec70b06bb6b23117c7282a65a713ff1",
+  "size": 2663701,
+  "sha256": "5c1c6a058096c1d957b64fde7e74e321c0e44e4c5446d8527ce1b81f1b426ece",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.12.apk",
-  "notes": "收货地址可提前预设：我的→收货地址预设，按城市保存地址并可「预置到账号」；锁单/预检自动按预设补地址；分单卡片显示地址状态，不在配送范围可一键去配置；修预检用旧固定坐标误判配送范围",
-  "publishedAt": "2026-12-22T12:17:58.265Z"
+  "apkVersioned": "pdl-watch-5.2.13.apk",
+  "notes": "收货地址按 token 独立选择：我的→收货地址（按账号）→刷新地址，从各自胖东来小程序地址簿选地址并保存，锁单/预检直接使用所选地址 ID 与字段；修复预检坐标",
+  "publishedAt": "2026-12-22T12:23:12.303Z"
 }
