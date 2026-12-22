@@ -1,11 +1,11 @@
 {
-  "versionCode": 96,
-  "versionName": "5.2.17",
+  "versionCode": 97,
+  "versionName": "5.2.18",
   "minSdk": 26,
-  "size": 2664377,
-  "sha256": "ae46a030ca7ba5ea3e397c37aa22f0e2e027e9b640eff0633a44a25273eaff52",
+  "size": 2665413,
+  "sha256": "747fb65c2a0ff9cdead3c04cb7edab8de988ec68f9b52765801d45896510a539",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.17.apk",
-  "notes": "修 CART201508 真因：提交购物车更新时跳过失效/售罄旧商品（stockStatus 1/2/15，小程序 invalidWareList 规则），不再把失效商品一起提交导致整单被拒；日志输出购物车有效/失效 SKU",
-  "publishedAt": "2026-12-22T15:34:29.452Z"
+  "apkVersioned": "pdl-watch-5.2.18.apk",
+  "notes": "修本地门店结算 PME20008：按小程序流程先发不带时段的 info 探路，读取门店真实可选配送时段（shipTime.defaultShipType / currentShipTimeItem[0] / timeList_），再用该时段发正式 info；老逻辑回退",
+  "publishedAt": "2026-12-22T15:52:06.642Z"
 }
