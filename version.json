@@ -1,11 +1,11 @@
 {
-  "versionCode": 85,
-  "versionName": "5.2.6",
+  "versionCode": 86,
+  "versionName": "5.2.7",
   "minSdk": 26,
-  "size": 2658241,
-  "sha256": "3b14adef6fb181eec6c93170bdf565cfb626454d43eca8e1f1486cfab48e5f12",
+  "size": 2660909,
+  "sha256": "f78d23cb3a3439f1a19a42838eca76fdde0bc989837843f6b5f280d07cf0615f",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.6.apk",
-  "notes": "修锁单：门店超出配送范围时明确提示（不再误报「购物车未勾选」）；修登录态自动续签：token 有效期 7→30 天，到期前自动续签，不再每 7 天掉一次激活",
-  "publishedAt": "2026-12-19T10:51:50.968Z"
+  "apkVersioned": "pdl-watch-5.2.7.apk",
+  "notes": "监听页勾选多个商品→测试锁单→配置分单：同门店同单号合并为一单、不同单号分别锁单，每个可用账号各锁一份；新增抓购版「到货自动锁单」：同轮补货同门店合并一单（多账号各锁一份，待支付不付款）",
+  "publishedAt": "2026-12-22T11:10:52.844Z"
 }
