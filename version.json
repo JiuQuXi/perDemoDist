@@ -1,11 +1,11 @@
 {
-  "versionCode": 88,
-  "versionName": "5.2.9",
+  "versionCode": 90,
+  "versionName": "5.2.11",
   "minSdk": 26,
-  "size": 2661733,
-  "sha256": "d84418905aa25902646d2fc8550b865238ede65b87edbca6cfbfdd60e3ac3c8e",
+  "size": 2662101,
+  "sha256": "742e7a8f0d344c9dff9cafa0272086e98b2374a7f073e81a2ff67e20f2561615",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.9.apk",
-  "notes": "监听页按分单业务重新设计：按「第N单·门店」卡片展示；顶部「调整分单」→勾选商品→新建一单或移入已有单（支持整单勾选、自动保存）；卡片右上角「测试锁这单」整单合并锁单；到货自动锁单按预分单整组同单",
-  "publishedAt": "2026-12-22T11:49:24.719Z"
+  "apkVersioned": "pdl-watch-5.2.11.apk",
+  "notes": "修复 App 内更新：首次需开启「安装未知应用」，授权返回后自动继续下载→校验→安装（即使进程被回收也不丢待更新信息）；更新包优先从自建服务器下载（更快更稳），镜像兜底；手动检查更新记住版本信息，下载中不重复弹窗",
+  "publishedAt": "2026-12-22T12:08:38.091Z"
 }
