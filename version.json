@@ -1,11 +1,11 @@
 {
-  "versionCode": 94,
-  "versionName": "5.2.15",
+  "versionCode": 95,
+  "versionName": "5.2.16",
   "minSdk": 26,
-  "size": 2663777,
-  "sha256": "b9912d3b9a451121070ed784589907ad599b2d8f53517fa281843c74f8133d17",
+  "size": 2663841,
+  "sha256": "a40aa2d51d9d3eed05b7d4d0ed54e7ab8d60f38f2f73fa8a58f4138603ff6894",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.15.apk",
-  "notes": "去掉 App 自身的收货手机号限制：不再因多个账号同一收货手机号拦截锁单，也不在地址页警告；保留按账号独立选择小程序地址、结果展示实际地址/手机号；平台 RK20001 原样显示",
-  "publishedAt": "2026-12-22T14:56:25.172Z"
+  "apkVersioned": "pdl-watch-5.2.16.apk",
+  "notes": "修整单被售罄商品拖死（CART201508）：测试锁这单只锁定当前有货商品，自动跳过售罄/缺货并在确认框列明；原生逐个SKU加购/勾选，能加的再合并同单",
+  "publishedAt": "2026-12-22T15:15:09.016Z"
 }
