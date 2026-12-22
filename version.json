@@ -1,11 +1,11 @@
 {
-  "versionCode": 98,
-  "versionName": "5.2.19",
+  "versionCode": 99,
+  "versionName": "5.2.20",
   "minSdk": 26,
-  "size": 2665857,
-  "sha256": "bef4067cc98da10725ebeeee9dbc84325c1e2e76542c1f4e4b54b8cb853d007c",
+  "size": 2665877,
+  "sha256": "1a74ab3fa940afa017a992a1b9ad385580d7ce0959d9b1f9a9e040e4e3a3be22",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.19.apk",
-  "notes": "修 info 探路：按小程序首次进结算页真实请求，去掉 shipmentType 并补 businessType/addressDetail/hasAddrLists；探路1/探路2/回退，日志打印探路模块与 shipTime 片段",
-  "publishedAt": "2026-12-22T16:03:04.584Z"
+  "apkVersioned": "pdl-watch-5.2.20.apk",
+  "notes": "锁单结果展示平台真实原因：190201 配送/自提均已约满（当日名额满）不再被后续 PME20008 覆盖；本地店需次日名额刷新尽早下单",
+  "publishedAt": "2026-12-22T16:11:13.245Z"
 }
