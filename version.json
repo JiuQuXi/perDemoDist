@@ -1,11 +1,11 @@
 {
-  "versionCode": 87,
-  "versionName": "5.2.8",
+  "versionCode": 88,
+  "versionName": "5.2.9",
   "minSdk": 26,
-  "size": 2661729,
-  "sha256": "a30b31d06bfed8ff0749ab77ddc4eaee80b64bf56c365b9d7b10547110a1aa37",
+  "size": 2661733,
+  "sha256": "d84418905aa25902646d2fc8550b865238ede65b87edbca6cfbfdd60e3ac3c8e",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.8.apk",
-  "notes": "监听商品提前分单：新增「分单设置」，随时给监听商品设第几单并保存；测试锁单和到货自动锁单都按预分单合并/拆单（同门店同单号同单，售罄自动跳过尽量同单）",
-  "publishedAt": "2026-12-22T11:34:22.701Z"
+  "apkVersioned": "pdl-watch-5.2.9.apk",
+  "notes": "监听页按分单业务重新设计：按「第N单·门店」卡片展示；顶部「调整分单」→勾选商品→新建一单或移入已有单（支持整单勾选、自动保存）；卡片右上角「测试锁这单」整单合并锁单；到货自动锁单按预分单整组同单",
+  "publishedAt": "2026-12-22T11:49:24.719Z"
 }
