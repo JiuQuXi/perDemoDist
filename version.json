@@ -1,11 +1,11 @@
 {
-  "versionCode": 99,
-  "versionName": "5.2.20",
+  "versionCode": 100,
+  "versionName": "5.2.21",
   "minSdk": 26,
-  "size": 2665877,
-  "sha256": "1a74ab3fa940afa017a992a1b9ad385580d7ce0959d9b1f9a9e040e4e3a3be22",
+  "size": 2666533,
+  "sha256": "bcf7b3d03b0f44c4bb691de777180b864157741f329a8f2d14d096b7f3a75402",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.20.apk",
-  "notes": "锁单结果展示平台真实原因：190201 配送/自提均已约满（当日名额满）不再被后续 PME20008 覆盖；本地店需次日名额刷新尽早下单",
-  "publishedAt": "2026-12-22T16:11:13.245Z"
+  "apkVersioned": "pdl-watch-5.2.21.apk",
+  "notes": "工作/工作资料 token 过期（TRAGW10000）时自动从该用户 MMKV 最新 loginInfo 换新 token 并探活，通过则替换用于本次锁单；190201 约满提示保留",
+  "publishedAt": "2026-12-22T16:20:05.166Z"
 }
