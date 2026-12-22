@@ -1,11 +1,11 @@
 {
-  "versionCode": 100,
-  "versionName": "5.2.21",
+  "versionCode": 101,
+  "versionName": "5.2.22",
   "minSdk": 26,
-  "size": 2666533,
-  "sha256": "bcf7b3d03b0f44c4bb691de777180b864157741f329a8f2d14d096b7f3a75402",
+  "size": 2667217,
+  "sha256": "47adf6c244c8847a9f1d32602cce563f98f13d6a1ef76279d56cf12ca81c8e48",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.21.apk",
-  "notes": "工作/工作资料 token 过期（TRAGW10000）时自动从该用户 MMKV 最新 loginInfo 换新 token 并探活，通过则替换用于本次锁单；190201 约满提示保留",
-  "publishedAt": "2026-12-22T16:20:05.166Z"
+  "apkVersioned": "pdl-watch-5.2.22.apk",
+  "notes": "上传日志新增小程序调试信息（每账号完整身份token/ticket/loginId/uuid/openId/userId/storeId/dtd/ua/sys、选中地址、监听列表）；info失败时GrabLog记录InfoDebug探路/最终响应原文；便于本地复现",
+  "publishedAt": "2026-12-22T16:37:20.590Z"
 }
