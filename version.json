@@ -1,11 +1,11 @@
 {
-  "versionCode": 97,
-  "versionName": "5.2.18",
+  "versionCode": 98,
+  "versionName": "5.2.19",
   "minSdk": 26,
-  "size": 2665413,
-  "sha256": "747fb65c2a0ff9cdead3c04cb7edab8de988ec68f9b52765801d45896510a539",
+  "size": 2665857,
+  "sha256": "bef4067cc98da10725ebeeee9dbc84325c1e2e76542c1f4e4b54b8cb853d007c",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.18.apk",
-  "notes": "修本地门店结算 PME20008：按小程序流程先发不带时段的 info 探路，读取门店真实可选配送时段（shipTime.defaultShipType / currentShipTimeItem[0] / timeList_），再用该时段发正式 info；老逻辑回退",
-  "publishedAt": "2026-12-22T15:52:06.642Z"
+  "apkVersioned": "pdl-watch-5.2.19.apk",
+  "notes": "修 info 探路：按小程序首次进结算页真实请求，去掉 shipmentType 并补 businessType/addressDetail/hasAddrLists；探路1/探路2/回退，日志打印探路模块与 shipTime 片段",
+  "publishedAt": "2026-12-22T16:03:04.584Z"
 }
