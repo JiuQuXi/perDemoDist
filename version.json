@@ -1,11 +1,11 @@
 {
-  "versionCode": 103,
-  "versionName": "5.2.24",
+  "versionCode": 104,
+  "versionName": "5.2.25",
   "minSdk": 26,
-  "size": 2667741,
-  "sha256": "c3601a61d046b021f49a6e74f9b1a67fc7ffd3d24031f2b669f8c1d8d163d27a",
+  "size": 2668081,
+  "sha256": "0ace2b12391c276db4b2a051c29e4a99436dbe6366b1799cfe78533368b04293",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.24.apk",
-  "notes": "监听页删除更明确：每件商品右侧改为红色「删除」按钮；调整分单模式可勾选多个后「删除所选」批量删除监听",
-  "publishedAt": "2026-12-22T16:57:15.083Z"
+  "apkVersioned": "pdl-watch-5.2.25.apk",
+  "notes": "到货自动锁单：库存不足/超出限购且数量>1时立即降为1件重试一次；只把同组当前有货(sell=true)商品放入自动单；AutoLock日志记录开始/结果/重试平台原文",
+  "publishedAt": "2026-12-26T12:29:04.949Z"
 }
