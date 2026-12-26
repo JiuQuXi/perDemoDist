@@ -1,11 +1,11 @@
 {
-  "versionCode": 104,
-  "versionName": "5.2.25",
+  "versionCode": 105,
+  "versionName": "5.2.26",
   "minSdk": 26,
-  "size": 2668081,
-  "sha256": "0ace2b12391c276db4b2a051c29e4a99436dbe6366b1799cfe78533368b04293",
+  "size": 2668993,
+  "sha256": "e5c6d5ef35410f753bd7f31e83a43b083f26530de9bbd12db5774f8db721fd8c",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.25.apk",
-  "notes": "到货自动锁单：库存不足/超出限购且数量>1时立即降为1件重试一次；只把同组当前有货(sell=true)商品放入自动单；AutoLock日志记录开始/结果/重试平台原文",
-  "publishedAt": "2026-12-26T12:29:04.949Z"
+  "apkVersioned": "pdl-watch-5.2.26.apk",
+  "notes": "按小程序JS对齐：cart válid过滤 stockStatus 1/2/8/9/15/20 + stock=0 + wareType3；多SKU先整组一次updateCart成功就省请求(失败回退逐个)；CartStatus日志打印stockStatus/stock/restStock/maxCount/checked/count；保留库存不足降为1重试",
+  "publishedAt": "2026-12-26T12:47:58.614Z"
 }
