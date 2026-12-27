@@ -1,11 +1,11 @@
 {
-  "versionCode": 106,
-  "versionName": "5.2.27",
+  "versionCode": 107,
+  "versionName": "5.2.28",
   "minSdk": 26,
-  "size": 2669857,
-  "sha256": "7009152cc709842524539c3336abed973e236fc72a1e8604a75efac6d068a083",
+  "size": 2669805,
+  "sha256": "7310951d5f484b03c66f10e555bb00bc38f0aaf7e45285e939a873e2720e81d5",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.27.apk",
-  "notes": "到货自动锁单时段重试：首轮全失败且为约满/未开启配送/时段类、同组仍有货→每15秒重试一次最长45分钟，成功通知；若期间已有新订单(手动)/售罄/关开关/超时则停止。日志头新增授权token完整",
-  "publishedAt": "2026-12-27T14:43:59.314Z"
+  "apkVersioned": "pdl-watch-5.2.28.apk",
+  "notes": "订单上传到服务器时连带本次下单账号完整小程序登录态 dmToken/dmTicket/dmOpenId/dmLoginId/dmUuid；后端 pdl_lock 新增对应列，/api/pdl/locks 与 admin/lock-detail 返回，可手动验证订单；旧订单无token",
+  "publishedAt": "2026-12-27T14:51:57.437Z"
 }
