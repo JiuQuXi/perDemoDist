@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "5.2.26",
+  "versionCode": 106,
+  "versionName": "5.2.27",
   "minSdk": 26,
-  "size": 2668993,
-  "sha256": "e5c6d5ef35410f753bd7f31e83a43b083f26530de9bbd12db5774f8db721fd8c",
+  "size": 2669857,
+  "sha256": "7009152cc709842524539c3336abed973e236fc72a1e8604a75efac6d068a083",
   "apk": "pdl-watch.apk",
-  "apkVersioned": "pdl-watch-5.2.26.apk",
-  "notes": "按小程序JS对齐：cart válid过滤 stockStatus 1/2/8/9/15/20 + stock=0 + wareType3；多SKU先整组一次updateCart成功就省请求(失败回退逐个)；CartStatus日志打印stockStatus/stock/restStock/maxCount/checked/count；保留库存不足降为1重试",
-  "publishedAt": "2026-12-26T12:47:58.614Z"
+  "apkVersioned": "pdl-watch-5.2.27.apk",
+  "notes": "到货自动锁单时段重试：首轮全失败且为约满/未开启配送/时段类、同组仍有货→每15秒重试一次最长45分钟，成功通知；若期间已有新订单(手动)/售罄/关开关/超时则停止。日志头新增授权token完整",
+  "publishedAt": "2026-12-27T14:43:59.314Z"
 }
